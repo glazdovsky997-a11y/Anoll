@@ -1,0 +1,6 @@
+by let: "
+    a = 1
+    b = 2
+"
+
+outprint a + b
